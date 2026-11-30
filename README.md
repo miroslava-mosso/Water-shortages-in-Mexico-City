@@ -1,6 +1,6 @@
 # Water service reports in Mexico City
 
-**Work in progress · Proyecto del curso de Ciencia de Datos JR · Miroslava Mosso Rojas**
+**Work in progress · JR Data Science Course Project · Miroslava Mosso Rojas**
 
 How do citizen reports of water shortages vary across Mexico City's boroughs, and how might reporting rates relate to social development? This project uses public water-service records and the 2020 Social Development Index, with a focus on Iztapalapa. The [notebook](Reportes_de_agua_Miroslava.ipynb) is in Spanish.
 
