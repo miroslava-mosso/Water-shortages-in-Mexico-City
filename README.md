@@ -1,6 +1,6 @@
 # Water service reports in Mexico City
 
-**Work in progress · JR Data Science Course Project · Miroslava Mosso Rojas**
+**Work in progress · JR Data Science Course Project � Miroslava Mosso Rojas**
 
 How do citizen reports of water shortages vary across Mexico City's boroughs, and how might reporting rates relate to social development? This project uses public water-service records and the 2020 Social Development Index, with a focus on Iztapalapa. The [notebook](Reportes_de_agua_Miroslava.ipynb) is in Spanish.
 
@@ -8,7 +8,7 @@ How do citizen reports of water shortages vary across Mexico City's boroughs, an
 
 ## Resumen en español
 
-El proyecto explora si las tasas de reportes ciudadanos de falta de agua se relacionan con indicadores de desarrollo social de 2020 (es la base de datos más reciente que se encuentra disponible) y cómo se compara Iztapalapa con las demás alcaldías. La base de reportes abarca de enero de 2022 a principios de febrero de 2024. El periodo propuesto para la comparación es 2022–2023. Las tasas permitirán comparar la frecuencia de los reportes, que puede depender tanto de los problemas de suministro como del acceso a los canales de telecomunicación para reportarlos.
+El proyecto explora si las tasas de reportes ciudadanos de falta de agua se relacionan con indicadores de desarrollo social y cómo se compara Iztapalapa con las demás alcaldías. La base de reportes abarca de enero de 2022 a principios de febrero de 2024. El periodo propuesto para la comparación es 2022–2023. Las tasas permitirán comparar la frecuencia de los reportes, que puede depender tanto de los problemas de suministro como del acceso a los canales para reportarlos.
 
 ## Datos y ejecución
 
