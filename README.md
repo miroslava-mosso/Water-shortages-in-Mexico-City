@@ -16,7 +16,7 @@ El proyecto explora si las tasas de reportes ciudadanos de falta de agua se rela
 
    | Fuente | Nombre local |
    | --- | --- |
-   | [Reportes de incidentes de agua](https://www.datos.cdmx.gob.mx/dataset/reportes-de-agua/resource/a8069e94-c7cb-45d7-8166-561e80884422) | `Reportes_de_agua_cdmx.csv` o la exportaciÃ³n JSON de CKAN con `fields` y `records` como `Reportes_de_agua_cdmx.json` |
+   | [Reportes de incidentes de agua](https://www.datos.cdmx.gob.mx/dataset/reportes-de-agua/resource/a8069e94-c7cb-45d7-8166-561e80884422) | `Reportes_de_agua_cdmx.csv` o la exportación JSON de CKAN con `fields` y `records` como `Reportes_de_agua_cdmx.json` |
    | [Índice de Desarrollo Social 2020 por alcaldía](https://datos.cdmx.gob.mx/dataset/indice-de-desarrollo-social-de-la-ciudad-de-mexico-2020/resource/4a4c5668-1e7f-44d7-a448-6321f09074bf) | `indice_desarrollo_social_cdmx.csv` |
    | [Diccionario de IDS CDMX a nivel alcaldÃ­a](https://www.datos.cdmx.gob.mx/dataset/indice-de-desarrollo-social-de-la-ciudad-de-mexico-2020/resource/b72683c6-4557-4adb-911e-e6bbb41e54b7) | `diccionario_alcaldia.xlsx` |
 
