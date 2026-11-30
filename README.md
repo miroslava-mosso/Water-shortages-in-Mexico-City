@@ -8,7 +8,7 @@ How do citizen reports of water shortages vary across Mexico City's boroughs, an
 
 ## Resumen en español
 
-El proyecto explora si las tasas de reportes ciudadanos de falta de agua se relacionan con indicadores de desarrollo social y cómo se compara Iztapalapa con las demás alcaldías. La base de reportes abarca de enero de 2022 a principios de febrero de 2024. El periodo propuesto para la comparación es 2022–2023. Las tasas permitirán comparar la frecuencia de los reportes, que puede depender tanto de los problemas de suministro como del acceso a los canales para reportarlos.
+El proyecto explora si las tasas de reportes ciudadanos de falta de agua se relacionan con indicadores de desarrollo social de 2020 (es la base de datos más reciente que se encuentra disponible) y cómo se compara Iztapalapa con las demás alcaldías. La base de reportes abarca de enero de 2022 a principios de febrero de 2024. El periodo propuesto para la comparación es 2022–2023. Las tasas permitirán comparar la frecuencia de los reportes, que puede depender tanto de los problemas de suministro como del acceso a los canales de telecomunicación para reportarlos.
 
 ## Datos y ejecución
 
